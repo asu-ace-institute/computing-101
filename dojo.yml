@@ -1,0 +1,15 @@
+name: Computing 101
+type: welcome
+id: computing-101
+image: pwncollege/challenge-legacy:latest
+award:
+  emoji: 💻
+modules:
+- id: your-first-program
+- id: introspecting
+- id: memory
+- id: advanced-memory
+- id: hello-hackers
+- id: assembly-crash-course
+- id: debugging-refresher
+- id: building-a-web-server
